@@ -57,6 +57,6 @@ python control.py
 
 Python, OpenCV, MediaPipe 1.3.0 (Tasks API), pyautogui, playerctl
 
-##Demo Video Link
+## Demo Video Link
 
 https://drive.google.com/drive/folders/1b-2zm-VQHpRN8mUiS-pwtUAP7Khds5UA?usp=sharing
